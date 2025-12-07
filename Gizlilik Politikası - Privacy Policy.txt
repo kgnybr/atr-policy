@@ -1,0 +1,89 @@
+Gizlilik Politikası
+Amatör Telsizcilik Rehberi
+
+Son Güncelleme Tarihi: 7 Aralık 2025
+
+Amatör Telsizcilik Rehberi, kullanıcı gizliliğine büyük önem verir. Bu gizlilik politikası, uygulamamızın hangi verileri topladığını ve bu verilerin nasıl kullanıldığını açıklar.
+
+Giriş ve İçerik Kaynağı
+Amatör Telsizcilik Rehberi uygulaması, kullanıcılara amatör telsizcilikle ilgili bilgi sağlamak amacıyla tasarlanmıştır.
+
+Uygulamada yer alan tüm sınav soruları ve ilgili içerikler, T.C. Ulaştırma ve Altyapı Bakanlığı, Kıyı Emniyeti Genel Müdürlüğü (KEGM) tarafından hazırlanmış ve herkese açık şekilde kullanıma sunulmuş olan Soru Bankası'ndan alınmıştır.
+
+1. Veri Toplama ve Kullanımı
+Amatör Telsizcilik Rehberi, temel işlevleri için (rehber içeriği) herhangi bir kişisel tanımlayıcı bilgi (ad, e-posta, çağrı işareti vb.) toplamaz, kaydetmez veya işlemez.
+
+Uygulama içinde yaptığınız arama sorguları veya okuduğunuz sayfalar gibi kullanım bilgileri, size daha hızlı hizmet sunmak amacıyla cihazınızın yerel belleğinde (offline) tutulabilir, ancak internet üzerinden tarafımıza gönderilmez veya kaydedilmez.
+
+2. Üçüncü Taraf Hizmetleri (Reklamlar)
+Uygulamamız, hizmetin ücretsiz sunulabilmesi için üçüncü taraf reklam hizmetlerini kullanmaktadır.
+
+Google AdMob: Uygulamamız, Google tarafından sağlanan AdMob reklam hizmetini kullanmaktadır. Bu hizmet, reklamların gösterilmesi ve kişiselleştirilmesi amacıyla cihazınızdan veri toplayabilir.
+
+Toplanan Veriler: Reklam hizmetleri tarafından toplanan veriler genellikle şunlardır:
+
+Cihazınızın IP adresi.
+
+Reklam Kimliği (Advertising ID) veya diğer cihaz tanımlayıcıları.
+
+Cihazınızın türü, işletim sistemi gibi bilgiler.
+
+Veri Kullanımı: Bu veriler, size daha alakalı ve kişiselleştirilmiş reklamlar sunmak, reklam performansını analiz etmek ve reklam sahtekarlığını önlemek amacıyla Google AdMob ve bağlı üçüncü taraf reklam ortakları tarafından işlenir.
+
+Bu üçüncü taraf hizmetlerin kendi gizlilik politikaları bulunmaktadır. Google AdMob'un veri kullanımı hakkında daha fazla bilgi edinmek için lütfen Google'ın Gizlilik Politikası'nı inceleyiniz.
+
+3. Veri Güvenliği
+Uygulama, temel rehber verilerinizi çevrimdışı tutar.
+
+Reklam hizmetleri tarafından toplanan verilerin güvenliği, ilgili üçüncü taraf hizmet sağlayıcının sorumluluğundadır.
+
+4. Politika Değişiklikleri
+Bu gizlilik politikası, Uygulamamıza yeni özellikler eklenmesi durumunda zaman zaman güncellenebilir. Güncellemeler, Uygulama içinde veya [Web Siteniz Varsa URL'si] üzerinden bildirilecektir.
+
+5. İletişim
+Bu gizlilik politikası hakkında sorularınız veya geri bildirimleriniz için lütfen [theegclub@gmail.com] adresi üzerinden bizimle iletişime geçin.
+
+Privacy Policy (English Translation)
+Amateur Radio Guide
+
+Last Updated: December 7, 2025
+
+Amateur Radio Guide takes user privacy very seriously. This privacy policy explains what data our app collects and how it is used.
+
+Introduction and Content Source
+The Amateur Radio Guide application is designed to provide users with information related to amateur radio.
+
+All exam questions and related content included in the Application are sourced from the Question Bank prepared by the Republic of Turkey Ministry of Transport and Infrastructure, General Directorate of Coastal Safety (KEGM), and made publicly available.
+
+1. Data Collection and Use
+Amateur Radio Guide, for its core functions (guide content), does not collect, save, or process any personally identifiable information (name, email, call sign, etc.).
+
+Usage information, such as your search queries or the pages you read within the application, may be stored locally on your device's memory to offer you faster service, but it is never sent or saved to us over the internet.
+
+2. Third-Party Services (Advertisements)
+Our application uses third-party advertising services to offer the service for free.
+
+Google AdMob: Our app uses the AdMob advertising service provided by Google. This service may collect data from your device for the purpose of serving and personalizing advertisements.
+
+Data Collected: Data collected by advertising services typically includes:
+
+Your device's IP address.
+
+The Advertising ID or other device identifiers.
+
+Information such as your device type and operating system.
+
+Data Usage: This data is processed by Google AdMob and its affiliated third-party advertising partners to provide you with more relevant and personalized ads, analyze ad performance, and prevent ad fraud.
+
+These third-party services have their own privacy policies. To learn more about how Google AdMob uses data, please review Google's Privacy Policy.
+
+3. Data Security
+The App stores your core guide data offline.
+
+The security of data collected by advertising services is the responsibility of the respective third-party service provider.
+
+4. Policy Changes
+This privacy policy may be updated from time to time, particularly if new features are added to our App (such as features requiring a server connection or user account). Updates will be communicated within the App or via [Your Website URL If Any].
+
+5. Contact Us
+If you have any questions or feedback regarding this privacy policy, please contact us at [theegclub@gmail.com].
